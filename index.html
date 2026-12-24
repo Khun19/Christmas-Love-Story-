@@ -76,8 +76,12 @@ button:disabled{opacity:.25;cursor:default}
     <div class="controls"><button id="back">← Back</button><button id="next">Next chapter →</button></div>
   </div>
 </section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script>
+window.addEventListener("error",function(e){if(!document.getElementById("loading").classList.contains("done")){document.getElementById("loading").innerHTML="<p style='color:#f8eee0;text-align:center;padding:24px'>Unable to load 3D scene. Please refresh or check your connection.</p>";}},true);
+</script>
 <script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+import * as THREE from 'three';
 import { RoomEnvironment } from 'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/environments/RoomEnvironment.js';
 
 const $=id=>document.getElementById(id);
